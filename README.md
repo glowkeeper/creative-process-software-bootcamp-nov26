@@ -47,8 +47,8 @@ prototype works and you can explain it.
 | 4 | Begin a staged migration using React components and props |
 | 5 | Read, review and restore important behaviour in React |
 | 6 | Make an appropriate part of the application remember information |
-| 7 | Build, debug, simplify and stabilise your prototype |
-| 8 | Deploy and rehearse in the morning, then present to MarBelle |
+| 7 | Build, debug, simplify and stabilise your prototype, then deploy it |
+| 8 | Check your deployment and rehearse in the morning, then present to MarBelle |
 
 The course gives you more independence over time. A small prototype you
 understand is more valuable than a larger application you cannot explain.
