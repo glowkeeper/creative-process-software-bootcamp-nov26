@@ -176,7 +176,7 @@ footer {
   width: 100%;
   margin-bottom: 0.75rem;
   border-radius: 0.35rem;
-  aspect-ratio: 2 / 3;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   display: block;
   background-color: var(--background);

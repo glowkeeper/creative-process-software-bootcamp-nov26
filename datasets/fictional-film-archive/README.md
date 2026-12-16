@@ -116,12 +116,12 @@ Film identifiers are consistent across all three stages, so the same folder
 serves every stage. Copy `images/` alongside the film data you are using and the
 stored paths will resolve.
 
-The artwork is deliberately abstract: geometric shapes, typography and a colour
+The artwork is deliberately abstract: geometric shapes and a colour
 assigned by film form. It contains no photographs, no film stills and no people.
 This keeps every poster wholly fictional, removes any licensing or attribution
 requirement, and means no image can be mistaken for a real work.
 
-Regenerate the posters after changing film titles, years, forms or countries:
+Regenerate the posters after changing film titles or forms:
 
 ```bash
 node scripts/generate-film-posters.mjs
